@@ -1,0 +1,28 @@
+import matplotlib.pyplot as plt
+import numpy as np
+
+# 1. Створюємо набір точок для осі x (від -3 до 3)
+x = np.linspace(-3, 3, 500)
+
+# 2. Обчислюємо значення функції
+# Y(x) = 15 * sin(10*x) * cos(3*x)
+y = 15 * np.sin(10 * x) * np.cos(3 * x)
+
+# 3. Побудова графіка
+plt.plot(x, y, 
+         label='Y(x) = 15*sin(10*x)*cos(3*x)',  # Текст для легенди
+         color='blue',                         # Колір лінії
+         linestyle='-',                        # Суцільний тип лінії
+         linewidth=3)                          # Товщина лінії
+
+# 4. Оформлення графіка
+plt.title('Графік функції (Варіант 5)', fontsize=15) # Назва графіка
+plt.xlabel('Вісь X', fontsize=12, color='darkblue')      # Підпис осі X
+plt.ylabel('Вісь Y', fontsize=12, color='darkblue')      # Підпис осі Y
+
+# 5. Відображення легенди та сітки
+plt.legend()      # Показати легенду
+plt.grid(True)    # Увімкнути сітку
+
+# 6. Показ графіка на екрані
+plt.show()
